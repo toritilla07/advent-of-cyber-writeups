@@ -1,0 +1,55 @@
+# Day XX – Challenge Name
+
+**Event:** TryHackMe Advent of Cyber 2026  
+**Room:** [Link to TryHackMe room]  
+**Difficulty:** [Difficulty]
+
+## Overview
+
+A brief introduction to the challenge, its objectives, and the cybersecurity concepts covered.
+
+## Learning Objectives
+
+- Objective 1
+- Objective 2
+- Objective 3
+
+## Tools Used
+
+|  Tool  |   Purpose   |
+|--------|-------------|
+| Tool 1 | Description |
+| Tool 2 | Description |
+
+## Methodology
+
+### 1. Initial Enumeration
+
+Describe the initial investigation and observations.
+
+### 2. Analysis
+
+Explain the techniques, commands, and tools used.
+
+### 3. Exploitation / Investigation
+
+Document the relevant technical process, where permitted.
+
+### 4. Results
+
+Summarize the findings and explain what they demonstrate.
+
+## Key Takeaways
+
+- What I learned
+- New techniques I practiced
+- Important cybersecurity concepts
+
+## References
+
+- [TryHackMe Room](ROOM-LINK)
+- Additional learning resources
+
+---
+
+*Writeup created as part of my Advent of Cyber 2026 learning journey.*
