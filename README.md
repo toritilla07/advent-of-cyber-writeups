@@ -5,7 +5,7 @@ Here I will be completing writeups of every challenge for TryHackMe's 2026 Adven
 
 Advent of Cyber is hosted annually by TryHackMe and participants complete daily hands-on challenges which cover a variety of cybersecurity concepts and skills. 
 
-Some fo the topics covered in the 2026 Advent of Cyber are:
+Some of the topics covered in the 2026 Advent of Cyber are:
     - Linux
     - Networking
     - Web Security
@@ -14,3 +14,5 @@ Some fo the topics covered in the 2026 Advent of Cyber are:
     - Cryptography
     - Penetration Testing
     - Security Operations
+
+Note: All writeups were written by me without the help of AI, however I did use AI to help me format my writeups in an organized and legibile manor.
