@@ -6,11 +6,12 @@ Difficulty: Easy
 
 Overview
 In this room we learn about Windows user accounts, the difference between the different accounts, and how to monitor the activity on those accounts. Then we use Local Users and Groups and the Event Viewer to investigate user accounts, identify suspicious activity, and find evidence of an unauthorized account.
+
 Learning Objectives
-Understand what an operating system does and why it keeps track of user accounts
-Tell the difference between standard user and administrator accounts, and explain how groups and built-in accounts fit in
-Use Local Users and Groups and Event Viewer to review accounts, account creations, and logins
-Spot a suspicious account and disable it
+- Understand what an operating system does and why it keeps track of user accounts
+- Tell the difference between standard user and administrator accounts, and explain how groups and built-in accounts fit in
+- Use Local Users and Groups and Event Viewer to review accounts, account creations, and logins
+- Spot a suspicious account and disable it
 
 Tools Used
 |           Tool            |                                               Purpose                                     |
@@ -26,7 +27,6 @@ The first thing I did in this room, once I clicked the View Site button was to i
 
 2. Exploitation / Investigation
 After seeing all of the Users present on the machine, I went into the Event Viewer and filtered for the Event ID 4720 in order to see if any of the Users had accounts that were recently created. Vihari had created a new account named holly and another one named buzz, but this was not automatically suspicious since Vihari is a part of the IT department. The administrator user had created a new account named betti_user. Then, since the challenge instructions said that any login between 18:00 on November 30th and 08:00 on December 1st is suspicious I filtered the Logs again by Event ID 4624 and saw that there were several logons between these two dates.
-
  
 3. Results
 When looking at the accounts that logged in during the two dates, most of them were Vihari carrying out backups and doing IT work while everyone was out of office. However, there was a logon from Vihari that coincided with around the same time that the betti_user account was created and granted Administrative privileges. The betti_user account was then logged into which is very suspicious. This led me to believe that the betti_user account should not be present on the machine so I then disabled account and got the final flag needed for the room.
