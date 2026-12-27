@@ -14,8 +14,8 @@ Learning Objectives
 - Understand password managers and multi-factor authentication
 
 Tools Used
-|       Tool        |                                               Purpose                                     |
-|-------------------|-------------------------------------------------------------------------------------------|
+| Tool              | Purpose                                                                                                           |
+|-------------------|-------------------------------------------------------------------------------------------------------------------|
 | MFA               | Sends a code or a link in order to make it more difficult to log into an account that doesn’t belong to you       |
 | Password Manager  | Shows all passwords and for what services the passwords are for. This makes it more likely for people to choose   |
 |                   | strong passwords because instead of having to remember them all they can just reference the password manager      |        

@@ -14,7 +14,7 @@ Learning Objectives
 - Spot a suspicious account and disable it
 
 Tools Used
-|           Tool            |                                               Purpose                                     |
+| Tool                      |  Purpose                                                                                  |
 |---------------------------|-------------------------------------------------------------------------------------------|
 | Local Users and Groups    | Shows every account on the machine, including what groups the users/accounts are apart of |
 | Event Viewer              | Shows important events with a corresponding Event ID                                      |

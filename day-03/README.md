@@ -13,8 +13,8 @@ Learning Objectives
 - Learn why phishing works and the different techniques that make it work
 
 Tools Used
-|              Tool            |                    Purpose                        |
-|---------------------------   |---------------------------------------------------|
+| Tool                         | Purpose                                           |
+|------------------------------|---------------------------------------------------|
 | Simulated Phishing Emails    | Give you familiarity with common phishing tactics |
 
 

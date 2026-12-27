@@ -15,7 +15,7 @@ Learning Objectives
 - Investigate a running service
 
 Tools Used
-|    Tool     |                                                                   Purpose                                                   |
+| Tool        | Purpose                                                                                                                     |
 |-------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Terminal    | Allows you to enter commands to navigate through the Linux file system, view files, and check information about the machine |
 
