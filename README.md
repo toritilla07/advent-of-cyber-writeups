@@ -15,4 +15,22 @@ Some of the topics covered in the 2026 Advent of Cyber are:
     - Penetration Testing
     - Security Operations
 
-Note: All writeups were written by me without the help of AI, however I did use AI to help me format my writeups in an organized and legibile manor.
+Daily Writeups:
+|Day     | Challenge           |
+|------------------------------|
+|01      | Who's Home          |
+|02      | Key Under the Mat   |
+|03      | Gone Phishing       |
+|04      | /home Alone         |
+|05      | Open House          |
+|06      | hLLM Alone          |
+|07      | Home (Page) Alone   |
+|08      | Behind Every Door   |
+|09      | Next Door Neighbour |
+|10      | Let Myself In       |
+
+Disclaimer:
+All writeups were written by me without the help of AI, however I did use AI to help me format my writeups in an organized and legibile manor.
+
+Acknowledgements:
+A big thank you to TryHackMe for hosting Advent of Cyber and providing an opportunity to learn and practice different cybersecurity skills.
